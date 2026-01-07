@@ -2,6 +2,7 @@
 
 A sleek, **dark-themed sticky notes application** built with **React** and **Tailwind CSS**.  
 This app allows users to quickly jot down ideas, organize daily tasks, and manage notes using a clean and intuitive **sticky-note style interface**.
+
 ---
 ## 🌐 Website Preview
 
