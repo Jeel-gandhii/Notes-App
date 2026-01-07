@@ -1,16 +1,54 @@
-# React + Vite
+# 📝 Sticky Notes App – Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek, **dark-themed sticky notes application** built with **React** and **Tailwind CSS**.  
+This app allows users to quickly jot down ideas, organize daily tasks, and manage notes using a clean and intuitive **sticky-note style interface**.
+---
+## 🌐 Website Preview
 
-Currently, two official plugins are available:
+<img width="screen" height="682" alt="Screenshot 2026-01-07 112020" src="https://github.com/user-attachments/assets/2ae751b8-0406-43d2-985a-80fe2c9cf17c" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
+## 🎨 Inspiration & Credits
 
-## React Compiler
+This project focuses on **clean UI**, **functional design**, and **effective state management**.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **UI Inspiration:** Modern dark-mode dashboard layouts  
+- **Guidance & Learning:** *Sheryians Coding School* – for React fundamentals, state handling, and component architecture  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Tech Stack
+
+- **Framework:** React (Vite)
+- **Styling:** Tailwind CSS
+- **Icons / Graphics:** Custom CSS for notebook & sticky-note aesthetics
+- **State Management:** React `useState`
+
+---
+
+## ✨ Features
+
+- 📝 **Dynamic Note Creation**  
+  Add notes instantly with a title and detailed description.
+
+- 📒 **Sticky Note UI**  
+  Notes appear as realistic legal-pad style cards with a ring-binder header.
+
+- 🗑️ **Delete Notes**  
+  Remove completed or unwanted notes with a single click.
+
+- 📱 **Responsive Layout**  
+  Two-pane layout adapts seamlessly across screen sizes.
+
+- 🌙 **Dark Mode Design**  
+  Eye-friendly dark UI with
+
+---
+## 📂 Project Structure
+```
+src/
+├── App.jsx # Make all the Code Here
+└── index.css # Tailwind imports & custom styles
+```
+---
+*Built with ❤️ by Jeel Gandhi*
